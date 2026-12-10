@@ -1,4 +1,4 @@
-# 🧮 Simple Calculator Using Python Tkinter
+#  Simple Calculator Using Python Tkinter
 
 ## Project Overview
 
